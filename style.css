@@ -1,0 +1,17 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #111111;
+}
+
+.top-heading {
+    background-color: #ffffffdc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 18px 30px;
+}
