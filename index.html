@@ -12,6 +12,39 @@
     <div class="top-heading">
         <span class="logo-text">QR Studio</span>
     </div>
+
+    <div class="intro-box">
+        <h1>Instant Text to QR Code</h1>
+    </div>
+
+
+
+    <div class="main-box">
+
+        <div class="left-side">
+            <div class="input-group">
+                <div class="row-between">
+                    <label>Content (Text or URL)</label>
+                    <button id="clear-btn" class="clear-btn">Clear</button>
+                </div>
+
+
+                <textarea id="qr-text" rows="3" placeholder="Type text or link here..."></textarea>
+                <div class="row-right">
+                    <label class="check-box">
+                        <input type="checkbox" id="realtime" checked> Real-time update
+                    </label>
+                </div>
+            </div>
+
+            <div class="two-cols">
+                <div class="color-card">
+                    <span class="small-label">Foreground Color</span>
+                    <div class="color-row">
+                        <input type="color" id="fg-color" value="#000000">
+                        <input type="text" id="fg-hex" value="#000000" maxlength="7">
+                    </div>
+                </div>
 </body>
 <script src="script.js"></script>
 
