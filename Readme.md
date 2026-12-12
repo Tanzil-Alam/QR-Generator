@@ -17,3 +17,12 @@ This is a website to turn your Text or Link into a QR Code without waiting. Its 
 # Demo
 
 For watching the demo, go to - https://tanzil-alam.github.io/QR-Generator/
+
+# Idea
+
+I was wanted to make a website that generates QR-Code Because most of online website always uses their logo, So I made it without logo. Also added features like real-time update and customizable colour.
+
+# AI Use
+Here is a little bit AI use. I took a little help while learning Javascript features and about CSS Librarys learning. But its not much and not AI coding.
+
+# Image
