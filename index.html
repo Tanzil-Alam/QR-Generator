@@ -4,20 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QR-Generator</title>
+    <title>QR Studio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <div class="top-heading">
         <span class="logo-text">QR Studio</span>
     </div>
 
     <div class="intro-box">
         <h1>Instant Text to QR Code</h1>
+        <p>Type any URL or text below to generate your QR code.</p>
     </div>
-
-
 
     <div class="main-box">
 
@@ -27,9 +27,7 @@
                     <label>Content (Text or URL)</label>
                     <button id="clear-btn" class="clear-btn">Clear</button>
                 </div>
-
-
-                <textarea id="qr-text" rows="3" placeholder="Type text or link here..."></textarea>
+                <textarea id="qr-text" rows="3" placeholder="Type text or link here...">https://seyam.me</textarea>
                 <div class="row-right">
                     <label class="check-box">
                         <input type="checkbox" id="realtime" checked> Real-time update
@@ -64,7 +62,21 @@
                     <button class="preset-btn" data-fg="#ffffff" data-bg="#0f172a">Dark</button>
                 </div>
             </div>
+
+            <div class="input-group">
+                <span class="small-label">Export Size</span>
+                <select id="qr-size">
+                    <option value="128">128 x 128 px</option>
+                    <option value="256" selected>256 x 256 px</option>
+                    <option value="512">512 x 512 px</option>
+                </select>
+            </div>
+
+            <button id="generate-btn" class="dark-btn">Generate QR Code</button>
+        </div>
+
+
+        <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 
 </html>
