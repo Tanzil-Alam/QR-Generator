@@ -75,8 +75,27 @@
             <button id="generate-btn" class="dark-btn">Generate QR Code</button>
         </div>
 
+        <div class="right-side">
+            <div class="row-between">
+                <span class="small-label">Live Preview</span>
+                <span id="size-tag" class="size-tag">256 x 256 px</span>
+            </div>
 
-        <script src="script.js"></script>
+            <div class="qr-square-box" id="qr-frame">
+                <canvas id="qr-canvas"></canvas>
+                <div id="empty-msg" class="empty-msg">Type something to see QR</div>
+            </div>
+
+            <div class="bottom-btns">
+                <button id="download-btn" class="dark-btn">Download PNG</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="toast" class="toast">Done</div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
