@@ -24,7 +24,9 @@ I was wanted to make a website that generates QR-Code Because most of online web
 
 # AI Use
 Here is a little bit AI use. I took a little help while learning Javascript features and about CSS Librarys learning. But its not much and not AI coding.
+# Setup
 
+Want to update it as you want? You can. Just download the zip file from github and extract it. Then Go to your code editor and open the folder. Thats it.
 # Image
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c3390fdd-54ec-450f-90cb-f0591c2eecf7" />
